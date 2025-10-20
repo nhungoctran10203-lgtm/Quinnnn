@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc mừng 20/10 Vui vẻ! 🎉</title>
+    <style>
+        /* CSS để tạo kiểu dáng cho trang */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fce4ec; /* Màu nền hồng nhạt */
+            color: #d81b60; /* Màu chữ hồng đậm */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 40px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            max-width: 90%;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            color: #e91e63;
+        }
+
+        h2 {
+            font-size: 1.5em;
+            margin-top: 5px;
+            font-weight: 300;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin-top: 20px;
+            color: #333;
+        }
+
+        .greeting-image {
+            width: 150px;
+            height: auto;
+            margin-top: 30px;
+            /* Nếu bạn có file GIF riêng, hãy đặt đường dẫn vào thuộc tính src */
+            /* Ví dụ: src="mewmew.gif" */
+        }
+
+        .flower-emoji {
+            font-size: 4em;
+            display: block;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Chúc mừng 20-10 🎉</h1>
+        <h2>Ngày Phụ nữ Việt Nam</h2>
+        <span class="flower-emoji">🌸</span>
+        <p>
+            **Gửi lời chúc tốt đẹp nhất đến bạn!**<br>
+            Mong bạn luôn rạng rỡ, xinh đẹp và hạnh phúc như những bó hoa!
+        </p>
+        
+        <p style="margin-top: 30px; color: #777;">
+            *Lời chúc này dành tặng riêng cho bạn!*
+        </p>
+    </div>
+</body>
+</html>
